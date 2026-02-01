@@ -11,7 +11,7 @@ function AdminDashboard() {
 
   // 🔐 Admin protection
   if (!user || user.role?.toUpperCase() !== "ADMIN") {
-    return <Navigate to="/login" />;
+    return <Navigate to="/login" replace />;
   }
 
   useEffect(() => {
@@ -23,16 +23,24 @@ function AdminDashboard() {
     setOrders(res.data);
   };
 
-const changeStatus = async (id, status) => {
-  try {
-    await updateOrderStatus(id, status); // now sending correct payload
-    alert("Order status updated");
-    fetchOrders(); // refresh the orders table
-  } catch (err) {
-    console.error(err.response?.data || err);
-    alert("Failed to update status");
-  }
-};
+  const changeStatus = async (id, status) => {
+    try {
+      await updateOrderStatus(id, status);
+      alert("Order status updated");
+      fetchOrders();
+    } catch (err) {
+      console.error(err.response?.data || err);
+      alert("Failed to update status");
+    }
+  };
+
+  // 🚪 LOGOUT FUNCTION
+  const handleLogout = () => {
+    if (window.confirm("Are you sure you want to logout?")) {
+      localStorage.removeItem("user");
+      navigate("/login", { replace: true });
+    }
+  };
 
   return (
     <div className="admin-dashboard">
@@ -45,6 +53,11 @@ const changeStatus = async (id, status) => {
           <li onClick={() => navigate("/orders")}>Orders</li>
           <li onClick={() => navigate("/users")}>Users</li>
           <li>Settings</li>
+
+          {/* LOGOUT */}
+          <li className="logout" onClick={handleLogout}>
+           Logout
+          </li>
         </ul>
       </aside>
 
@@ -56,19 +69,18 @@ const changeStatus = async (id, status) => {
 
         {/* ========== STATS ========== */}
         <div className="stats-cards">
-  <div className="card total">
-    Total Orders: {orders.length}
-  </div>
+          <div className="card total">
+            Total Orders: {orders.length}
+          </div>
 
-  <div className="card pending">
-    Pending: {orders.filter(o => o.status === "PENDING").length}
-  </div>
+          <div className="card pending">
+            Pending: {orders.filter(o => o.status === "PENDING").length}
+          </div>
 
-  <div className="card delivered">
-    Delivered: {orders.filter(o => o.status === "DELIVERED").length}
-  </div>
-</div>
-
+          <div className="card delivered">
+            Delivered: {orders.filter(o => o.status === "DELIVERED").length}
+          </div>
+        </div>
 
         {/* ========== ORDERS TABLE ========== */}
         <div className="orders-table">
@@ -97,25 +109,25 @@ const changeStatus = async (id, status) => {
                       </div>
                     ))}
                   </td>
-                  <td>
-                    ₹{order.totalPrice ? order.totalPrice.toFixed(2) : 0}
-                  </td>
+                  <td>₹{order.totalPrice?.toFixed(2) || 0}</td>
                   <td>{order.status}</td>
                   <td>
-  <select
-    value={order.status}
-    onChange={e => changeStatus(order.id, e.target.value)}
-  >
-    <option value="PENDING">PENDING</option>
-    <option value="OUT_FOR_DELIVERY">OUT_FOR_DELIVERY</option>
-    <option value="DELIVERED">DELIVERED</option>
-  </select>
-</td>
-
+                    <select
+                      value={order.status}
+                      onChange={e =>
+                        changeStatus(order.id, e.target.value)
+                      }
+                    >
+                      <option value="PENDING">PENDING</option>
+                      <option value="OUT_FOR_DELIVERY">
+                        OUT_FOR_DELIVERY
+                      </option>
+                      <option value="DELIVERED">DELIVERED</option>
+                    </select>
+                  </td>
                 </tr>
               ))}
             </tbody>
-
           </table>
         </div>
       </main>

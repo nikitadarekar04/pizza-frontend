@@ -6,7 +6,7 @@ function Navbar() {
     <nav className="navbar">
       {/* Left side brand */}
       <div className="nav-left">
-        Pizza Hub
+        Pizza Paradise
       </div>
 
       {/* Right side links */}

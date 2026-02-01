@@ -1,7 +1,15 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
 /* FULL PAGE */
 .home-container {
   height: 100vh;                      /* Full screen height */
-  background: linear-gradient(135deg, #f4f4f4 0%, #e0f0fc 100%); /* Soft gradient bg to match navbar blue */
+  background-image: url("../assets/pizza.jpg"); /* Background image */
+  background-size: cover;      /* image covers full area */
+  background-repeat: no-repeat;
+  background-position: center;
   display: flex;
   justify-content: center;
   align-items: center;
@@ -24,7 +32,7 @@
   margin-bottom: 16px;
   font-size: 32px;
   font-weight: 700;
-  color: #1a237e; /* Match navbar “Pizza Hub” color */
+ /* Match navbar “Pizza Hub” color */
   letter-spacing: 1px;
 }
 
@@ -46,7 +54,7 @@
 
 /* BUTTONS */
 .home-btn {
-  background-color: #75BFEC;          /* Match navbar accent */
+  background-image: url("../assets/pizza.jpg"); /* Background image */         /* Match navbar accent */
   color: #ffffff;
   border: none;
   padding: 14px 36px;
@@ -56,6 +64,7 @@
   cursor: pointer;
   transition: all 0.3s ease;
 }
+
 
 /* HOVER */
 .home-btn:hover {

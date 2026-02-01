@@ -1,6 +1,11 @@
 /* Google Font */
 @import url("https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap");
 
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
 .navbar {
   background-color: #ffffff;
   padding: 16px 48px;
@@ -43,11 +48,13 @@
 /* Hover */
 .nav-link:hover {
   background-color: #70c6fc;
+   background-image: url("../assets/Chikan.jpg");    
   color: #ecf1f1;
 }
 
 /* Active */
 .nav-link.active {
   background-color: #70c6fc;
+   background-image: url("../assets/Chikan.jpg");    
   color: #7F1D1D;
 }

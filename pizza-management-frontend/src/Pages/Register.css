@@ -1,7 +1,16 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
 /* PAGE BACKGROUND */
 .register-container {
   height: 70vh;
-  background-color: #f4f4f4;          /* Same app background */
+  background-color: #f4f4f4; 
+  background-image: url("../assets/pizza.jpg"); /* Background image */
+  background-size: cover;      /* image covers full area */
+  background-repeat: no-repeat;
+  background-position: center;         /* Same app background */
   display: flex;
   justify-content: center;
   align-items: center;
@@ -50,7 +59,8 @@
 .register-btn {
   width: 100%;
   height: 45px;
-  background-color: #75BFEC;          /* Same as Login */
+  background-color: #75BFEC;   
+  background-image: url("../assets/Chikan.jpg");       /* Same as Login */
   border: none;
   border-radius: 8px;
   color: #ffffff;

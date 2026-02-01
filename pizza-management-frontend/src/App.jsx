@@ -8,6 +8,7 @@ import Navbar from "./Navbar";
 import Footer from "./Footer";
 import MenuItemCard from "./components/MenuItemCard";
 import OrderCard from "./components/OrderCard";
+import Users from "./pages/Users";
 
 function App() {
   return (
@@ -21,6 +22,7 @@ function App() {
         <Route path="/register" element={<Register />} />
         <Route path="/orders" element={<OrderCard />} />
         <Route path="/customer" element={<CustomerDashboard />} />
+        <Route path="/users" element={<Users />} />
       </Routes>
       <Footer />
     </>

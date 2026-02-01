@@ -1,7 +1,16 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
 /* PAGE */
 .menu-container {
   padding: 24px;
   background: #f4f4f4;
+  background-image: url("../assets/pizza.jpg"); /* Background image */
+  background-size: cover;      /* image covers full area */
+  background-repeat: no-repeat;
+  background-position: center;
 }
 .menu-container h2 {
   text-align: center;

@@ -1,3 +1,9 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
 /* ================= MAIN LAYOUT ================= */
 .admin-dashboard {
   display: flex;
@@ -11,6 +17,7 @@
 .sidebar {
   width: 220px;
   background-color: #75BFEC;
+ background-image: url("../assets/Chikan.jpg");    
   padding: 20px;
   color: #ffffff;
   height: 100vh;
@@ -38,6 +45,15 @@
 .sidebar li:hover {
   background-color: rgba(255, 255, 255, 0.2);
 }
+
+/* LOGOUT BUTTON */
+.sidebar .logout {
+  margin-top: 40px;
+  background-color: rgba(255, 255, 255, 0.25);
+  font-weight: bold;
+}
+
+
 
 /* ================= MAIN CONTENT ================= */
 .main-content {
@@ -124,6 +140,7 @@
 
 .orders-table th {
   background-color: #70c6fc;
+   background-image: url("../assets/Chikan.jpg");    
   color: #ffffff;
 }
 
