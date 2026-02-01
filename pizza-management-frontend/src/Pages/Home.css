@@ -1,0 +1,64 @@
+/* FULL PAGE */
+.home-container {
+  height: 100vh;                      /* Full screen height */
+  background: linear-gradient(135deg, #f4f4f4 0%, #e0f0fc 100%); /* Soft gradient bg to match navbar blue */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: 'Arial', Helvetica, sans-serif;
+}
+
+/* CENTER CARD */
+.home-content {
+  background-color: #ffffff;
+  padding: 50px 70px;
+  border-radius: 16px;
+  text-align: center;
+  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.12);
+  max-width: 500px;
+  width: 90%;
+}
+
+/* TITLE */
+.home-content h1 {
+  margin-bottom: 16px;
+  font-size: 32px;
+  font-weight: 700;
+  color: #1a237e; /* Match navbar “Pizza Hub” color */
+  letter-spacing: 1px;
+}
+
+/* SUBTITLE */
+.home-content p {
+  margin-bottom: 32px;
+  color: #4b5563; /* Slightly darker gray for readability */
+  font-size: 17px;
+  line-height: 1.6;
+}
+
+/* BUTTON GROUP */
+.home-buttons {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+/* BUTTONS */
+.home-btn {
+  background-color: #75BFEC;          /* Match navbar accent */
+  color: #ffffff;
+  border: none;
+  padding: 14px 36px;
+  font-size: 16px;
+  font-weight: 600;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+/* HOVER */
+.home-btn:hover {
+  background-color: #1a237e;          /* Dark bluish hover */
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.25);
+}

@@ -1,0 +1,83 @@
+/* PAGE BACKGROUND */
+.login-container {
+  height: 70vh;
+  background-color: #f4f4f4;          /* Same app background */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* CARD */
+.login-box {
+  width: 380px;
+  padding: 40px 36px;
+  background-color: #ffffff;
+  border-radius: 14px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.12);
+  text-align: center;
+}
+
+/* HEADING */
+.login-box h2 {
+  margin-bottom: 26px;
+  font-size: 24px;
+  font-weight: 700;
+  color: #111827;
+}
+
+/* INPUTS */
+.login-box input {
+  width: 100%;
+  height: 45px;
+  margin-bottom: 16px;
+  padding: 0 14px;
+  border-radius: 8px;
+  border: 1px solid #d1d5db;
+  font-size: 14px;
+  outline: none;
+  transition: border-color 0.3s;
+}
+
+/* INPUT FOCUS */
+.login-box input:focus {
+  border-color: #75BFEC;              /* Neutral focus */
+}
+
+/* LOGIN BUTTON */
+.login-btn {
+  width: 100%;
+  height: 45px;
+  background-color: #75BFEC;          /* Same as Home buttons */
+  border: none;
+  border-radius: 8px;
+  color: #ffffff;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+/* HOVER */
+.login-btn:hover {
+  background-color: #75BFEC;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.25);
+}
+
+/* REGISTER TEXT */
+.register-link {
+  margin-top: 22px;
+  font-size: 14px;
+  color: #6b7280;
+}
+
+/* REGISTER LINK */
+.register-link a {
+  color: #75BFEC;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.register-link a:hover {
+  text-decoration: underline;
+}

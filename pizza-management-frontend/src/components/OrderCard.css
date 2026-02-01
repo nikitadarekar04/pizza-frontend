@@ -1,0 +1,89 @@
+/* Card container */
+.order-card {
+  background-color: #ffffff; /* White card */
+  border: 1px solid #d1e7ff; /* Sky blue border */
+  border-radius: 12px;
+  padding: 20px;
+  margin: 15px 0;
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.08);
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  color: #333;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.order-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 10px 20px rgba(0,0,0,0.12);
+}
+
+/* Header */
+.order-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 12px;
+}
+
+/* Order ID */
+.order-id {
+  color: #0d6efd; /* Sky blue */
+  font-weight: 600;
+  margin: 0;
+}
+
+/* Status badges */
+.status {
+  padding: 5px 12px;
+  border-radius: 20px;
+  font-weight: 600;
+  font-size: 0.9rem;
+  text-transform: capitalize;
+}
+
+.status.pending {
+  background-color: #fff3cd; /* Yellowish */
+  color: #856404;
+}
+
+.status.out_for_delivery {
+  background-color: #cce5ff; /* Light blue */
+  color: #004085;
+}
+
+.status.delivered {
+  background-color: #d4edda; /* Light green */
+  color: #155724;
+}
+
+/* Order details */
+.order-price,
+.order-time,
+.order-updated {
+  margin-bottom: 8px;
+  font-size: 0.95rem;
+}
+
+/* Order items */
+.order-items {
+  margin-top: 15px;
+}
+
+.order-items h5 {
+  margin-bottom: 8px;
+  color: #0d6efd;
+  font-size: 1rem;
+}
+
+.order-items ul {
+  list-style-type: none;
+  padding-left: 0;
+}
+
+.order-items li {
+  padding: 6px 10px;
+  margin-bottom: 6px;
+  border: 1px solid #e0f0ff;
+  border-radius: 8px;
+  background-color: #f0f8ff; /* Light sky blue */
+  font-size: 0.9rem;
+}
